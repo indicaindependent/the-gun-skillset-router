@@ -25,6 +25,10 @@ This architecture makes the mode selection explicit, mechanical, and logged.
 
 ### Layer 0 — permanent, pinned, never swapped
 
+> **Superseded.** This two-job Layer 0 is the original sketch, kept as the record of where the thesis started. The
+> current design has three jobs (time authority, router operator, delegation authority) plus an operator gate. It was
+> measured on a live agent on 2026-12-13 and is published with its hashes in [the Gunslinger's `layer-0/`](https://github.com/indicaindependent/gunslinger-multi-agent-orchestrator/tree/main/layer-0).
+
 A single identity that is always loaded and never exchanged for another. It has
 exactly two jobs.
 
